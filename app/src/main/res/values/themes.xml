@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DualSightPro" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">#07080C</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorPrimary">#FACC15</item>
+        <item name="colorOnPrimary">#0B0D14</item>
+        <item name="colorSurface">#141824</item>
+        <item name="colorOnSurface">#F8FAFC</item>
+    </style>
+</resources>
